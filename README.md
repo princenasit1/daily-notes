@@ -1,3 +1,2 @@
  # Daily Notes
 A simple place to store my daily thoughts.
-Add token navigation menu...
